@@ -14,6 +14,7 @@ toolchain needed, so you can just try them.
 | [**Gatekeeper-S3**](https://github.com/Badwordz/Gatekeeper-S3) | Secure Wi-Fi NAT router with DNS ad blocking and WireGuard for the ESP32-S3 | [Install](https://badwordz.github.io/Gatekeeper-S3/) |
 | [**StickWatch**](https://github.com/Badwordz/StickWatch) | Smartwatch firmware for the M5Stack StickS3 | [Install](https://badwordz.github.io/StickWatch/) |
 | [**FakeOBD**](https://github.com/Badwordz/FakeOBD) | ELM327 OBD-II simulator for ESP32 and M5Stack Atom Lite | [Install](https://badwordz.github.io/FakeOBD/) |
+| [**WeatherStation**](https://github.com/Badwordz/WeatherStation) | Animated weather station with burn advice (stookwijzer) for the ESP32 Cheap Yellow Display, English and Dutch | [Install](https://badwordz.github.io/WeatherStation/) |
 
 More projects are on the way, so keep an eye on this profile.
 
